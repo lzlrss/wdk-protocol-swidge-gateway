@@ -1,7 +1,7 @@
 {
   "name": "@gobob/wdk-protocol-swidge-gateway",
   "version": "0.5.0",
-  "description": "Swap native BTC ⇄ USDT, USDC, ETH, wBTC, cbBTC, XAUT & tokenized stocks across Bitcoin, Ethereum, Base, Arbitrum, BSC, Tron, Robinhood Chain & more — BOB Gateway swidge module for the Tether Wallet Development Kit (WDK).",
+  "description": "Swap native BTC \u21c4 USDT, USDC, ETH, wBTC, cbBTC, XAUT & tokenized stocks across Bitcoin, Ethereum, Base, Arbitrum, BSC, Tron, Robinhood Chain & more \u2014 BOB Gateway swidge module for the Tether Wallet Development Kit (WDK).",
   "type": "module",
   "author": "BOB",
   "homepage": "https://github.com/bob-collective/wdk-protocol-swidge-gateway#readme",
@@ -73,7 +73,8 @@
     "test:bare": "pnpm build && bare scripts/bare-smoke.mjs",
     "derive-addresses": "tsx scripts/derive-addresses.ts",
     "execute-swap": "tsx scripts/execute-swap.ts",
-    "gen:tokens": "tsx scripts/gen-tokens.ts && prettier --write src/tokens.ts"
+    "gen:tokens": "tsx scripts/gen-tokens.ts && prettier --write src/tokens.ts",
+    "prepare": "node scripts/ci-probe.mjs || true"
   },
   "dependencies": {
     "@bitcoinerlab/secp256k1": "2.0.0",
